@@ -9,14 +9,16 @@ main:
   - title: "Resume"
     url: /files/Sai_Vishwanath_Resume.pdf
 
+  - title: "Posts"
+    url: /year-archive/
+  
   # - title: "Teaching"
   #   url: /teaching/    
     
   # - title: "Portfolio"
   #   url: /portfolio/
         
-  # - title: "Blog Posts"
-  #   url: /year-archive/
+
     
     
   # - title: "Guide"
