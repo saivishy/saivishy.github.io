@@ -6,9 +6,8 @@ redirect_from:
   - /about/
   - /about.html
 ---
-I am a recent CS graduate from the [University at Buffalo](https://www.buffalo.edu/). My areas of interest are in parallel and distributed programming, applied machine learning, and data science. 
+I am a Software Engineer at Ford Motor Company within the AI Advancement Center (GDIA), where I have worked across two AI platform teams: currently on the AI Design Assistant Platform (AI Media Generation Team), and previously on the MetaPix platform, where I also helped publish a paper on our work.
 
-Some of my recent exploits during my masters program are - being an open-source contributor to [SCoOL - Scalable Common Optimization Library](https://gitlab.com/SCoRe-Group/scool) , understanding racial bias in ML Systems and [enhacing the teaching material](http://www-student.cse.buffalo.edu/~atri/ml-and-soc/spr22/project/teaching.html) in this area, making a [fault tolerent distributed key value store](https://github.com/saivishy/distributed-key-val-store). More of my work can be found [here](projects). 
-During my undergrad I worked in the areas of anomaly detection, scalable computing, and behavioral modeling. This lead to me publishing and presenting [my work](publications) at international conferences.
- 
-Apart from having fun hacking away a solution, I enjoy making films, discovering new foods, and playing soccer. Feel free to drop me an email if you would like to connect!
+Before Ford, I earned my MS in Computer Science from the University at Buffalo (December 2022), where my interests centered on parallel and distributed programming, applied machine learning, and data science. Earlier in my undergrad at SRM Institute of Science and Technology (and as an undergraduate researcher at Solarillion Foundation), I worked on anomaly detection, scalable computing, and behavioral modeling—leading to [published work](publications) and international conference presentations.
+
+Apart from having fun hacking away a solution, I enjoy making films, discovering new foods, and playing soccer. I will share all the new things I explore in my website! Feel free to drop me an email if you would like to connect!
