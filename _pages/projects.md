@@ -12,7 +12,7 @@ I learned how to implement socially equitable ML and better understand the propa
 
 ### Distracting Message Identification For Instant Messaging Platforms
 
-Worked under [Dr. Saad Yunus Sait](https://www.srmist.edu.in/department-of-computational-intelligence/faculty/drsaad) on this undergraduate research project. Built a preprocessing pipeline to consolidate and process messages from groups. Reconstructed models adapted from existing research to perform context-based filtering of distracting messages. The findings of this work are being revised for a journal submission.
+Worked under [Dr. Saad Yunus Sait](https://scholar.google.com/citations?view_op=list_works&hl=en&authuser=1&hl=en&user=_m3omWMAAAAJ&authuser=1) on this undergraduate research project. Built a preprocessing pipeline to consolidate and process messages from groups. Reconstructed models adapted from existing research to perform context-based filtering of distracting messages. The findings of this work are being revised for a journal submission.
 
 ## Parallel and Disrtibuted Programming
 
