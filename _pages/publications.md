@@ -4,6 +4,14 @@ title: "Publications"
 permalink: /publications/
 author_profile: true
 ---
+## [Metapix: A data-centric ai development platform for efficient management and utilization of unstructured computer vision data](https://arxiv.org/pdf/2409.12289)
+
+Published in *The 11th Annual Conf. on Computer Science, Computer Engineering & Applied Computing(CSCE)2024*
+
+Worked with my team at Ford to author and present the work on the MetaPix platform, which offers an efficient solution for managing unstructured data in Al/ML, with powerful tools for ingestion, processing, and more. It's a leap forward in data-centric Al development.
+
+[<i class="fab fa-fw fa-github" aria-hidden="true" href="google.com"></i>Code](https://github.com/saivishy/AndroidDataTheft){: .btn .btn--primary .btn--large}
+
 ## [A Non-intrusive Machine Learning Solution for Malware Detection and Data Theft Classification in Smartphones](https://arxiv.org/pdf/2102.06511.pdf)
 
 Published in *The 21st International Conference on Computational Science (ICCS 2021) Kraḱow, Poland, 2021*
